@@ -1,1 +1,0 @@
-Simple next test page
