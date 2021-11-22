@@ -29,7 +29,7 @@ Keeping both a single source of truth and an audit history of changes saves time
 
 ---
 
-### Features
+### Features Summary
 
 * Simple, multi-language content composition with Markdown syntax
 * Simultaneous, side-by-site content editing for two languages (Dual View)
