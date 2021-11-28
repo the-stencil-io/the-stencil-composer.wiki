@@ -40,7 +40,7 @@ You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv
 
 ---
 
-### Important notes
+## Important notes
 
 Once a link has been created, it is available globally throughout the application.
  
