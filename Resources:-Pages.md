@@ -44,6 +44,13 @@ All Pages MUST have a Markdown Level 1 Heading! A Level 1 Heading is created by 
 becomes
 
 # I am a level 1 Heading
+
+Why is this important? Level 1 Headings are the connection between your Articles (on the Stencil side) and your Topic names (on the service portal side). The text in your Page's first Level 1 Heading will be your Topic name in your Topic menu on the service portal.
+
+If your page does not include a level 1 Heading, or the Heading is improperly formatted, your Topic name will render as the Article's order number, followed by its technical name.
+
+[For more information, check out the FAQ](https://github.com/the-stencil-io/the-stencil-composer/wiki/FAQ:-Frequently-asked-questions#why-is-my-topic-name-in-the-service-portal-appearing-incorrectly-thats-not-how-i-named-it)
+
 ---
 
 ## Important notes
@@ -52,7 +59,7 @@ becomes
 
 * Because a Page corresponds directly to a locale, Pages cannot exist if the desired locale doesn't exist. This means that, if you want a page in a language you haven't added to your site content yet, you'll need to add that locale first, and only then start creating pages that use it.
 
-* A Page **must** have at least 1 Markdown Level 1 Header. The first occurrence of a Level 1 Header within a Page will provide the localised name for the Article that the end user sees in your content portal's Topic menu.
+* A Page **must** have at least 1 Markdown Level 1 Heading. The first occurrence of a Level 1 Heading within a Page will provide the localised name for the Article that the end user sees in your service portal's Topic menu.
 
 * A Page is specific to an Article, and it cannot exist outside of an Article. 
 
