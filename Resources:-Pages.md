@@ -35,6 +35,15 @@ For example, a page named `en.md` contains English language content, and the `.m
 
 The basic rule is this: 1 page == 1 locale. You can have as many Pages per Article as you wish, depending on how many languages you need to represent, but currently, there can only be ONE page per Article of the same locale. 
 
+## What is the most important Page element?
+
+All Pages MUST have a Markdown Level 1 Heading! A Level 1 Heading is created by ONE hashtag, a space, and then the heading name. For example:
+
+`# I am a level 1 Heading`
+
+becomes
+
+# I am a level 1 Heading
 ---
 
 ## Important notes
