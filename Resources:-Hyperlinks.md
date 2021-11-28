@@ -1,4 +1,4 @@
-Hyperlinks consist of three types: **internal**, **external**, or **phone**. 
+## Hyperlinks consist of three types
 
 **Internal**: These links connect users to pages under the domain that your organisation owns. For example, if your domain is `www.acme.com`, an internal link will link to pages under this domain such as `www.acme.com/services` or `www.acme.com/login`.  
 
@@ -7,7 +7,7 @@ Hyperlinks consist of three types: **internal**, **external**, or **phone**.
 **Phone**: This type of link allows you to list your contact phone numbers on your service portal.
 
 ---
-Hyperlinks have the following properties:
+## Hyperlinks have the following properties:
 
 * Locale  
 * Locale Label  
@@ -40,7 +40,7 @@ You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv
 
 ---
 
-**Important notes**
+### Important notes
 
 Once a link has been created, it is available globally throughout the application.
  
