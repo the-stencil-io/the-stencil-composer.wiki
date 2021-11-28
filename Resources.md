@@ -1,5 +1,3 @@
-## Stencil Resources
-
 The Stencil is comprised of several different elements, which we can refer to as "Resources". These resources are as follows:
 
 ### Articles
