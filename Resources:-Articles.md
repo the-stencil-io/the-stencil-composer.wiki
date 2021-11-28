@@ -23,6 +23,8 @@ The first article, 'our services' will appear above the second article, 'contact
 
 **Pages**: A page is your translated content. The most important element of a page is its first Markdown level 1 heading.  An article will not appear as a Topic on your Service Portal if has no pages inside of it. An article's name will appear as its technical name on the Service portal side if its pages do not have a level 1 Heading from which it can get its user-friendly name.
 
+**Hyperlinks and Services**: These are purely optional. 
+
 ---
 
 **Important notes**
@@ -32,6 +34,3 @@ Articles can be nested up to **two** levels. This means you can have one Parent 
 `150_Construction/100_Building_Permits`
 
 Article display names on the end-user side are taken from the first Markdown Level 1 Header in each Page. 
-
-**Hyperlinks and Services**: These are purely optional. 
-
