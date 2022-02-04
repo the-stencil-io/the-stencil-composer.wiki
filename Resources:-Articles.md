@@ -21,6 +21,8 @@ Articles have the following:
 
 The first article, 'our services' will appear above the second article, 'contact us' on the portal topic menu, because its order number is lower.
 
+In the case that no number is provided, articles will be ordered alphabetically by technical name.
+
 **Pages**: A page is your translated content. The most important element of a page is its first Markdown level 1 heading.  An article will not appear as a Topic on your Service Portal if has no pages inside of it. An article's name will appear as its technical name on the Service portal side if its pages do not have a level 1 Heading from which it can get its user-friendly name.
 
 **Hyperlinks and Services**: These are purely optional. 
