@@ -10,4 +10,5 @@ From this view, you can do the following:
 7. Create and view Releases
 8. View a graph of Release content which shows you which items were in which releases
 9. Create and view Page Templates
-10. Import site data via Migrations. This is useful for a quick site-wide restoration of data as a backup, for example.
+10. Import site data via Migrations. This is useful for a quick site-wide restoration of data as a backup, for example.  
+**NOTE**: This feature is not fully implemented yet.
