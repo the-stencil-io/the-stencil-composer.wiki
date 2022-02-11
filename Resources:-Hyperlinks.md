@@ -38,6 +38,13 @@ Example situation:
 
 You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv.md`. You create a link and set its locale to `en`. You then associate this link with your Article `100_Housing`. On the service portal side, your link will appear ONLY on your English-language (`en.md`) page, even though it was applied to the entire Article. If you want this link to appear on your Swedish language page (`sv.md`), you can give the link this additional locale and an appropriate Locale Label.
 
+## Deleting hyperlinks
+
+Hyperlinks can be deleted by navigating to the "LINKS" section of the explorer. 
+
+Select a link, then choose OPTIONS -> DELETE LINK
+
+The hyperlink will be removed from the application and all associations with articles / pages will be removed.
 ---
 
 ## Important notes
