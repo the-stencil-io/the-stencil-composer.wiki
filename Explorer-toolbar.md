@@ -1,1 +1,0 @@
-![Explorer toolbar](https://github.com/the-stencil-io/the-stencil-docs/blob/main/explorer-toolbar.png)
