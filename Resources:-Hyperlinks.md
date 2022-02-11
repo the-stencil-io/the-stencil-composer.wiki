@@ -45,6 +45,7 @@ Hyperlinks can be deleted by navigating to the "LINKS" section of the explorer.
 Select a link, then choose OPTIONS -> DELETE LINK
 
 The hyperlink will be removed from the application and all associations with articles / pages will be removed.
+
 ---
 
 ## Important notes
