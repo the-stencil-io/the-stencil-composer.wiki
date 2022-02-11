@@ -15,5 +15,7 @@ A Page template can be thought of as a skeleton for page content written in mark
 * Note 2
 
 ---
+
 Some text here
+
 ```
