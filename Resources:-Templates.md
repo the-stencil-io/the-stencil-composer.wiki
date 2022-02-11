@@ -32,4 +32,18 @@ When creating a Template, be sure to give it a name, a descriptive note, and a l
 See the example below on how the above markdown would look in the Template Composer:
 ![Template](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template2.png?raw=true)
 
+---
+
 ## Applying a template
+
+There are two ways to apply a template
+
+1. Apply at page creation: Create a new page, and IF you have any defined templates, you will have the option to select one of them. The new page will be created with the template already applied to it.
+
+![Template-new-page](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template-newpage.png)
+
+2. Apply during page editing: If you have any defined templates, a "T" icon will appear at the top of your page editor. Click the T, and select the template you wish to apply. The template will then be inserted at your cursor location.
+
+![Template-page-edit](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template-pageedit.png)
+
+
