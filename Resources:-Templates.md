@@ -30,6 +30,6 @@ Templates can be created in ACTIVITIES -> TEMPLATES.
 When creating a Template, be sure to give it a name, a descriptive note, and a level 1 heading!
 
 See the example below on how the above markdown would look in the Template Composer:
-![Template](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template1.png)
+![Template](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template2.png?raw=true)
 
 ## Applying a template
