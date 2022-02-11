@@ -1,6 +1,8 @@
 # Templates
 
-Templates are structures you can pre-define in order to make content creation and structuring more efficient.
+## What is a Template? 
+
+A Template is a structure you can pre-define in order to make content creation and structuring more efficient.
 
 ## Template Type: Page
 
@@ -19,3 +21,15 @@ A Page template can be thought of as a skeleton for page content written in mark
 Some text here
 
 ```
+Typing this structure out on each new page can be time-consuming. A template allows you to define this structure once, and then apply it to every page, both new and existing.
+
+## Creating a template
+
+Templates can be created in ACTIVITIES -> TEMPLATES.
+
+When creating a Template, be sure to give it a name, a descriptive note, and a level 1 heading!
+
+See the example below on how the above markdown would look in the Template Composer:
+![Template](https://github.com/the-stencil-io/the-stencil-docs/blob/main/activities/template1.png)
+
+## Applying a template
