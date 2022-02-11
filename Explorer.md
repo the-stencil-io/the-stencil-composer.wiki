@@ -1,4 +1,6 @@
-# The Explorer is the left menu section of the Stencil.  In the Explorer, you can view all your resources, including Articles, their Pages, Hyperlinks, and Services.
+# Explorer 
+
+The Explorer is the left menu section of the Stencil.  In the Explorer, you can view all your resources, including Articles, their Pages, Hyperlinks, and Services.
 
 ## Appearance and order of items in the Explorer
 
