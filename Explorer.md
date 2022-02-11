@@ -7,5 +7,7 @@ The Explorer has several features:
 * Top toolbar for context-switching: View only ARTICLES, HYPERLINKS, or SERVICES
 * Top toolbar quick-search
 
+![Explorer](https://github.com/the-stencil-io/the-stencil-docs/blob/main/explorer/explorer1.png)
+
 ---
 
