@@ -42,7 +42,7 @@ You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv
 
 Hyperlinks can be **REMOVED** from an Article or **DELETED** permanently from the site content:  
 * Deleting the hyperlink will remove it completely from the application, and all associations with articles / pages will be removed.
-* Removing the hyperlink from an Article will "disconnect" it from the Article, and it still will remain in the site data.
+* Removing the hyperlink from an Article will remove its association to that Article and all its pages, but it still will remain in the site data.
 
 To **REMOVE** a hyperlink from an Article:
 * Select an Article in the Explorer
