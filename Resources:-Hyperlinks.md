@@ -38,13 +38,23 @@ Example situation:
 
 You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv.md`. You create a link and set its locale to `en`. You then associate this link with your Article `100_Housing`. On the service portal side, your link will appear ONLY on your English-language (`en.md`) page, even though it was applied to the entire Article. If you want this link to appear on your Swedish language page (`sv.md`), you can give the link this additional locale and an appropriate Locale Label.
 
-## Deleting hyperlinks
+## DELETING hyperlinks globally or REMOVING hyperlinks from an Article
 
-Hyperlinks can be deleted by navigating to the "LINKS" section of the explorer. 
+Hyperlinks can be **REMOVED** from an Article or **DELETED** permanently from the site content:  
+* Deleting the hyperlink will remove it completely from the application, and all associations with articles / pages will be removed.
+* Removing the hyperlink from an Article will "disconnect" it from the Article, and it still will remain in the site data.
 
-Select a link, then choose OPTIONS -> DELETE LINK
+To **REMOVE** a hyperlink from an Article:
+* Select an Article in the Explorer
+* Expand the Links option
+* Select the Hyperlink you want to edit from the available options
+* Open the Edit Link dialog and remove the article from the "Select Article" dropdown.
 
-The hyperlink will be removed from the application and all associations with articles / pages will be removed.
+To **DELETE** a hyperlink:
+* Navigate to the "LINKS" section of the explorer via the explorer tabs at the top.
+* Select a link, then choose OPTIONS -> DELETE LINK
+
+<img width="442" alt="Screenshot 2024-05-19 at 09 31 28" src="https://github.com/the-stencil-io/the-stencil-composer/assets/47987958/6807913a-e089-44af-b754-ef1222580871">
 
 ---
 
@@ -52,6 +62,6 @@ The hyperlink will be removed from the application and all associations with art
 
 Once a link has been created, it is available globally throughout the application.
  
-If you don't want a certain link to appear on a page anymore, you can remove a link's association with an Article at any time without deleting the link from the application. 
+If you don't want a certain link to appear on a page anymore, you can REMOVE a link's association with an Article at any time without deleting the link from the application. 
 
-If you want to permanently delete a link, it is deleted globally from the application.
+If you want to DELETE a link, it is deleted globally from the application.
