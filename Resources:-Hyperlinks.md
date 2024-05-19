@@ -39,10 +39,9 @@ Example situation:
 You have an article: `100_Housing`.  This Article has two Pages: `en.md` and `sv.md`. You create a link and set its locale to `en`. You then associate this link with your Article `100_Housing`. On the service portal side, your link will appear ONLY on your English-language (`en.md`) page, even though it was applied to the entire Article. If you want this link to appear on your Swedish language page (`sv.md`), you can give the link this additional locale and an appropriate Locale Label.
 
 ## DELETING hyperlinks globally or REMOVING hyperlinks from an Article
-
 Hyperlinks can be **REMOVED** from an Article or **DELETED** permanently from the site content:  
-* Deleting the hyperlink will remove it completely from the application, and all associations with articles / pages will be removed.
 * Removing the hyperlink from an Article will remove its association to that Article and all its pages, but it still will remain in the site data.
+* Deleting the hyperlink will remove it completely from the application, and all associations with articles / pages will be removed.
 
 To **REMOVE** a hyperlink from an Article:
 * Select an Article in the Explorer
@@ -50,7 +49,7 @@ To **REMOVE** a hyperlink from an Article:
 * Select the Hyperlink you want to edit from the available options
 * Open the Edit Link dialog and remove the article from the "Select Article" dropdown.
 
-To **DELETE** a hyperlink:
+To **DELETE** a hyperlink from the site content:
 * Navigate to the "LINKS" section of the explorer via the explorer tabs at the top.
 * Select a link, then choose OPTIONS -> DELETE LINK
 
